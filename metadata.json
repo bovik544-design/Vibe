@@ -1,0 +1,6 @@
+{
+  "name": "Scholarship Navigator",
+  "description": "Discover, filter, and track elite international scholarships offline-first with an AI study guide counselor and dynamic matchmaker metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
